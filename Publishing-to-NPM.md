@@ -1,7 +1,10 @@
 Note: one other way to publish to npm is by editing the package.json files then executing the commands:
 
-npm login
-npm publish
+`npm login`
+
+then after logging in with an npm account that has write permissions:
+
+`npm publish --access public`
 
 1. After you're done with the development run ``` npm run gitcommit ```
 2. Push your changes
