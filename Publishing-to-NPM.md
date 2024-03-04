@@ -1,15 +1,20 @@
-Note: one other way to publish to npm is by editing the package.json files then executing the commands:
+To publish to npm is by edit the package.json files then executing the commands:
 
-`npm login`
+1. Make sure you have access rights to the NPM organizations related, namely:
+a. `https://www.npmjs.com/settings/responsive-ui/packages`
+b. `https://www.npmjs.com/settings/wetix/packages`
+
+Note: we're working on moving responsive-ui package into responsive-ui orgnisations.
+
+1. After you're done with the development run ``` npm run gitcommit ```
+
+2. Push your changes
+
+
+3. `npm login`
 
 then after logging in with an npm account that has write permissions:
 
-`npm publish --access public`
+4. `npm publish --access public`
 
-1. After you're done with the development run ``` npm run gitcommit ```
-2. Push your changes
-3. Go to https://github.com/wetix/responsive-ui/releases and draft a new release creating the correct git tag and selecting main branch
-Note: you can create a new tag by typting a new unique tag name, and pressing on "Create new tag on publish"
-<img width="1352" alt="image" src="https://github.com/wetix/responsive-ui/assets/18162964/936eaa6a-d183-4853-9a90-c1bfe5dfb1c6">
-
-4. On release creation, a github workflow will kick in to publish the latest version of the components
+5. Check the results on your terminal
