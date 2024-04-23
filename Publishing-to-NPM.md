@@ -8,7 +8,7 @@ b. `https://www.npmjs.com/settings/wetix/packages`
 
 Note: we're working on moving responsive-ui package into responsive-ui orgnisations.
 
-2. After you're done with the development run ``` npm run gitcommit ```
+2. After you're done with the development run ``` npm run bump ``` then ``` npm run gitcommit ```
 
 3. Push your changes
 
